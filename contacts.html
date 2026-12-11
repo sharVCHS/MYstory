@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Контакты </title>
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+       <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="burger">☰</label>
+    <nav>
+        <a href="projects.html"> Проекты </a>
+        <a href="index.html"> Обо мне </a>
+        <a href="contacts.html" class="active"> Контакты </a>
+        <a href="gallery.html"> Галерея </a>
+    </nav>
+                <button id="theme-btn"> Сменить тему </button>
+    <div class="container">
+        <h1> Связаться со мной </h1>
+        <form action="#" method="post">
+            <label for="name"> Имя </label>
+            <input type="text" id="name" name="name" required>
+            <label for="email"> Почта </label>
+            <input type="email" id="email" name="email" required>
+            <label for="message"> Сообщение </label>
+            <textarea name="message" id="message" rows="5"></textarea>
+            <button type="submit"> Отправить </button>
+        </form>
+            <footer>
+        © 2026 Вячеслав
+    </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
